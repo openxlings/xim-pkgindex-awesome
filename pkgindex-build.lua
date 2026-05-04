@@ -5,7 +5,7 @@ package = {
 
     authors = "sunrisepeak",
     license = "Apache-2.0",
-    repo = "https://github.com/d2learn/xim-pkgindex-awesome",
+    repo = "https://github.com/openxlings/xim-pkgindex-awesome",
 
     -- xim pkg info
     type = "auto-config",

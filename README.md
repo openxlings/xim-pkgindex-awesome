@@ -19,7 +19,7 @@
 
 ## 如何自建包索引/软件生态?
 
-- step1: 通过 [xim-pkgindex-template](https://github.com/new?template_name=xim-pkgindex-template&template_owner=d2learn) 创建一个基础包索引仓库
+- step1: 通过 [xim-pkgindex-template](https://github.com/new?template_name=xim-pkgindex-template&template_owner=openxlings) 创建一个基础包索引仓库
 - step2: 参考[xpkg](https://xlings.d2learn.org/documents/xpkg/intro.html)和[libxpkg](https://xlings.d2learn.org/documents/libxpkg/intro.html)文档编写包文件, 并添加到自建的包索引仓库中
 - step3: 使用`xim --add-indexrepo namespace:xxx.git`即可自动建立包索引并使用所编写的包
 - step4 (可选) : 添加自建的包索引仓库, 到该[xim-pkgindex-awesome]()中, 其他用户即可以使用`xlings install awesome:yourNamespace`来获取你维护的包索引及软件生态
@@ -30,15 +30,15 @@
 
 | 包索引仓库 | 命名空间 | 简介 |
 | --- | --- | --- |
-| [xim-pkgindex](https://github.com/d2learn/xim-pkgindex-awesome/blob/main/pkgs/x/xim.lua) | xim | xlings官方组织维护的包索引仓库 |
-| [xim-pkgindex-template](https://github.com/d2learn/xim-pkgindex-awesome/blob/main/pkgs/t/template.lua) | xim | 自建/镜像/私有包索引模板仓库 |
-| [xim-pkgindex-fromsource](https://github.com/d2learn/xim-pkgindex-awesome/blob/main/pkgs/f/fromsource.lua) | fromsource | 从源码构建软件的包索引仓库 |
-| [xim-pkgindex-d2x](https://github.com/d2learn/xim-pkgindex-awesome/blob/main/pkgs/d/d2x.lua) | d2x | d2x公开课项目索引仓库 |
-| [xim-pkgindex-scode](https://github.com/d2learn/xim-pkgindex-awesome/blob/main/pkgs/s/scode.lua) | scode | 源码资源索引仓库 |
-| [xim-pkgindex-dragonos](https://github.com/d2learn/xim-pkgindex-awesome/blob/main/pkgs/d/dragonos.lua) | dragonos | DragonOS社区软件/工具生态包索引仓库 |
+| [xim-pkgindex](https://github.com/openxlings/xim-pkgindex-awesome/blob/main/pkgs/x/xim.lua) | xim | xlings官方组织维护的包索引仓库 |
+| [xim-pkgindex-template](https://github.com/openxlings/xim-pkgindex-awesome/blob/main/pkgs/t/template.lua) | xim | 自建/镜像/私有包索引模板仓库 |
+| [xim-pkgindex-fromsource](https://github.com/openxlings/xim-pkgindex-awesome/blob/main/pkgs/f/fromsource.lua) | fromsource | 从源码构建软件的包索引仓库 |
+| [xim-pkgindex-d2x](https://github.com/openxlings/xim-pkgindex-awesome/blob/main/pkgs/d/d2x.lua) | d2x | d2x公开课项目索引仓库（external/d2learn） |
+| [xim-pkgindex-scode](https://github.com/openxlings/xim-pkgindex-awesome/blob/main/pkgs/s/scode.lua) | scode | 源码资源索引仓库 |
+| [xim-pkgindex-dragonos](https://github.com/openxlings/xim-pkgindex-awesome/blob/main/pkgs/d/dragonos.lua) | dragonos | DragonOS社区软件/工具生态包索引仓库 |
 
 ## 其他
 
-- xlings工具: https://github.com/d2learn/xlings
+- xlings工具: https://github.com/openxlings/xlings
 - xlings论坛版块: https://forum.d2learn.org/category/9/xlings
-- xim包索引主仓库: https://github.com/d2learn/xim-pkgindex
+- xim包索引主仓库: https://github.com/openxlings/xim-pkgindex
